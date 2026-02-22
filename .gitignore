@@ -1,0 +1,7 @@
+.venv/
+.env
+.vscode/
+tts-models/
+__launchServer.bat
+*.txt
+*.wav
